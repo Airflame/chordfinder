@@ -415,7 +415,7 @@ class MainWindow(QMainWindow):
         self.tuning_chk = QCheckBox("Compensate for the song's tuning")
         self.tuning_chk.setToolTip("Analyse chords and key relative to the measured reference pitch "
                                    "(for example A = 432 Hz) instead of A = 440 Hz.")
-        self.cache_chk = QCheckBox("Remember results (re-adding a song shows them instantly)")
+        self.cache_chk = QCheckBox("Remember results")
         clear_cache = QPushButton("Forget saved results")
         clear_cache.clicked.connect(self._clear_cache)
         self.chart_chk = QCheckBox("Save a chord chart next to each song (.chords.txt)")

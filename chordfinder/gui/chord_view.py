@@ -25,8 +25,8 @@ DEFAULT_FAMILY_COLORS = {
 }
 # The colours in use. The user can change them, so widgets look them up at paint time.
 FAMILY_COLORS = {f: QColor(c) for f, c in DEFAULT_FAMILY_COLORS.items()}
-FAMILY_NAMES = {TONIC: "tonic", SUBDOMINANT: "subdominant", DOMINANT: "dominant",
-                SECONDARY: "secondary dominant", CHROMATIC: "borrowed / chromatic", NONE: "no chord"}
+FAMILY_NAMES = {TONIC: "Tonic", SUBDOMINANT: "Subdominant", DOMINANT: "Dominant",
+                SECONDARY: "Secondary dominant", CHROMATIC: "Borrowed / Chromatic", NONE: "No chord"}
 _DEGREE_FAMILY = {"I": TONIC, "III": TONIC, "VI": TONIC, "II": SUBDOMINANT, "IV": SUBDOMINANT,
                   "V": DOMINANT, "VII": DOMINANT}
 
